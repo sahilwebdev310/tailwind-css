@@ -8,23 +8,25 @@
 </head>
 <body class="max-w-1440">
 
-    <header class="flex bg-amber-400 my-2 mx-auto w-7xl h-10 justify-between items-center ">
+    <header class="flex  my-2 mx-auto w-7xl h-10 justify-between items-center ">
 
         <img  class="w-29.5 h-7.5 ml-10" src="Logo.png" alt="Logo">
 
 
 
-        <nav class="flex gap-5 align-center" >
+        <nav class="flex gap-5" >
+            <div class="flex gap-5 items-center">
             <ul class="text-base">Features</ul>
             <ul class="text-base">About</ul>
             <ul class="text-base">Pricing</ul>
+            </div>
       
 
             <!-- options -->
             <label  for="resource-select"> </label>
 
-            <select class="bg-amber-400 w-25" name="resources" id="resource-select">
-            <option  value="documentation">Resourses</option>
+            <select class=" w-25" name="resources" id="resource-select">
+            <option class="text-base" value="documentation">Resourses</option>
             <option value="tutorials">Tutorials</option>
             <option value="blog">Blog</option>
             <option value="community">Community Forum</option>
@@ -32,12 +34,21 @@
             </select>
 
             <div class=" flex gap-3 mr-10">
-                <button>Sign in</button>
-                <button>Start</button>
+                <button class="border-2 border-olive-800 py-1 px-4 rounded-4xl text-base">Sign in</button>
+                <button class="border-2 border-olive-800 bg-olive-800 text-white py-1 px-4 rounded-4xl text-base">Start</button>
             </div>
 
          </nav>
     </header>
     
+    <main>
+        <section class="h-208 border-2 border-olive-800 mx-auto w-7xl relative overflow-hidden  ">
+            <img class="absolute blur-[100px] left-[682px] top-[402px] opeacity-50%" src="Ellipse 1.png" alt="eclipics">
+            <img class="absolute blur-[100px] left-[299px] top-[556px] opeacity-50% border-olive-800" src="Ellipse 2.svg" alt="eclipics">
+            <button class="bg-orange-400 rounded-full">sahil</button>
+            <div class="w-[571px] h-xl rounded-full  border-orange-400 border-[20px]"></div>
+            <div></div>
+        </section>
+    </main>
 </body>
 </html>
